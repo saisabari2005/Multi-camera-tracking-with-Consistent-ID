@@ -6,7 +6,9 @@ A complete, end-to-end pipeline for multi-camera people tracking using the **Wil
 
 ## Live Demo
 
-<video src="demo/live_demo.mp4" width="100%" controls></video>
+![Live Demo](demo/live_demo.gif)
+
+*Note: For the full 21-minute video demo, view [demo/live_demo.mp4](demo/live_demo.mp4).*
 
 ---
 
