@@ -1,0 +1,30 @@
+# WildTrack Multi-Camera Tracking System Configuration File
+
+# ── Dataset Settings ──────────────────────────────────────────────────────────
+data_root: "../Wildtrack"
+video_dir: "../Wildtrack"  # Set to null to use pre-extracted Image_subsets/
+
+# Cameras to process. Can be specified as a list (e.g. ['C1', 'C2']) or comma-separated string (e.g. 'cam1,cam2')
+# Example: "cam1,cam2" will only process camera 1 and camera 2.
+cameras: "cam1,cam2,cam3,cam4,cam5,cam6,cam7"
+
+# ── YOLO Detection & ByteTrack Settings ───────────────────────────────────────
+model: "yolo26n.pt"        # YOLO weights — yolo26n nano model
+conf_thresh: 0.35          # Detection confidence threshold
+track_thresh: 0.5          # Minimum track activation confidence
+match_thresh: 0.8          # IoU matching threshold for ByteTrack
+track_buffer: 30          # Number of frames to hold lost ByteTrack state (match t_thresh)
+
+# ── Projection & Association Settings ─────────────────────────────────────────
+d_thresh: 100.0            # Spatial gate (cm): strict gate for fresh tracks; 3x = relaxed gate for coasting tracks
+t_thresh: 30               # Max missed frames before a global track is aged out
+
+# ── Execution & Visualization Settings ────────────────────────────────────────
+ann_fps: 2.0               # Annotation cadence (Hz) used to calculate frame step
+video_step: 1              # Frame step (set to 1 to process every frame, null for auto-detect)
+max_frames: null           # Cap the number of processed frames (null for entire video)
+max_workers: 4             # Number of concurrent workers for YOLO threading
+visualize: true            # Generate floor plan visualization video / run OpenCV GUI
+overwrite: true            # Overwrite previously cached tracking/detection results
+delay_ms: 1                # Delay in cv2.imshow waitKey (ms) for live_demo playback
+

@@ -1,0 +1,16 @@
+# Core computer vision and deep learning
+ultralytics>=8.0.0
+supervision>=0.18.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Scientific computing
+scipy>=1.11.0
+
+# Evaluation
+motmetrics>=1.4.0
+
+# Progress display
+tqdm>=4.65.0
