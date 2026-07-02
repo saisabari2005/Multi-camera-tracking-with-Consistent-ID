@@ -4,6 +4,12 @@ A complete, end-to-end pipeline for multi-camera people tracking using the **Wil
 
 ---
 
+## Live Demo
+
+<video src="demo/live_demo.mp4" width="100%" controls></video>
+
+---
+
 ## Architecture Overview
 
 ```

@@ -168,4 +168,5 @@ Thumbs.db
 output/
 test_output.txt
 *.mp4
+!demo/live_demo.mp4
 viz_frames/
